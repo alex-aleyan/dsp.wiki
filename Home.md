@@ -7,6 +7,7 @@
         - https://www.youtube.com/watch?v=9yNQBWKRSs4&list=PLrAD71IQv85ezwBGS0JI-2i9s5b3Mz3ZH&index=5&t=68s
     - [Mike x Cohen](https://www.youtube.com/channel/UCUR_LsXk7IYyueSnXcNextQ)
     - [Barry Van Veen](https://www.youtube.com/user/allsignalprocessing)
+        - [FIR](https://youtube.com/playlist?list=PLGI7M8vwfrFP1i1Ht-ghMugjZ6ZTQ6lLh)
 - Hands on:
     - https://learn.bela.io/tutorials/c-plus-plus-for-real-time-audio-programming/phase-vocoder-part-1/
     - http://www.guitarpitchshifter.com/matlab.html

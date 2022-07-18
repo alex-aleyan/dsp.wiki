@@ -3,6 +3,8 @@
     - https://github.com/alex-aleyan/ece_theory/tree/master/dsp
 - YouTube:
     - My Playlist: https://www.youtube.com/watch?v=yWqrx08UeUs&list=PLrAD71IQv85ezwBGS0JI-2i9s5b3Mz3ZH
+        - https://www.youtube.com/watch?v=p1Jz0pZoKtY&list=PLrAD71IQv85ezwBGS0JI-2i9s5b3Mz3ZH&index=6
+        - https://www.youtube.com/watch?v=9yNQBWKRSs4&list=PLrAD71IQv85ezwBGS0JI-2i9s5b3Mz3ZH&index=5&t=68s
     - Mike x Cohen videos: https://www.youtube.com/channel/UCUR_LsXk7IYyueSnXcNextQ
 - Hands on:
     - https://learn.bela.io/tutorials/c-plus-plus-for-real-time-audio-programming/phase-vocoder-part-1/
